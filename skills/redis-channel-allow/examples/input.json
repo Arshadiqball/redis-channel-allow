@@ -1,0 +1,9 @@
+{
+  "schema": [
+    "invoice.paid",
+    "invoice.failed"
+  ],
+  "used": [
+    "invoice.paid"
+  ]
+}
